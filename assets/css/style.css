@@ -1,0 +1,1445 @@
+/* ==========================================================================
+   TUMPUKAN WARNA TEMA UTAMA: DEEP NAVY BLUE
+   ========================================================================== */
+:root {
+	--pink: #1d3557 !important;
+	--pink-muted: #f4f6f9 !important;
+	--pink-light: #e2eafc !important;
+	--pink-hover: #14243b !important;
+	--white: #fff;
+	--grey: #ccc;
+	--light-grey: #d4d4d4;
+	--very-light-grey: #eee;
+	--dark-grey: #999;
+	--dark: #151515;
+	--black: #000;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+* {
+	font-family: 'Work Sans', sans-serif;
+}
+
+body {
+    padding-bottom: 90px !important; 
+}
+
+body.transition {
+	animation: fadeInAnimation ease 2s;
+	animation-iteration-count: 1;
+	animation-fill-mode: forwards;
+}
+
+@keyframes fadeInAnimation {
+	0% { opacity: 0; }
+	100% { opacity: 1; }
+}
+
+html, body {
+	overflow-y: auto !important;
+	height: auto !important;
+}
+
+/* ==========================================================================
+   TOMBOL UTAMA & GLOBAL OVERRIDE NAVY
+   ========================================================================== */
+.btn-kirim-rsvp, 
+button.btn-kirim-rsvp,
+.btn-pink, 
+a.btn.btn-pink, 
+.card-acara .btn-pink,
+.btn-kirim {
+    background-color: #1d3557 !important;
+    background: #1d3557 !important;
+    border-color: #1d3557 !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    padding: 10px 25px !important;
+    border-radius: 50px !important;       
+    text-decoration: none !important;
+    display: inline-block !important;
+    border: none !important;
+    box-shadow: 0 4px 10px rgba(241, 91, 145, 0.3) !important;
+}
+
+.btn-kirim-rsvp:hover,
+.btn-pink:hover, 
+a.btn.btn-pink:hover,
+.btn-kirim:hover {
+    background-color: #14243b !important;
+    background: #14243b !important;
+    border-color: #14243b !important;
+    color: #ffffff !important;
+}
+
+.border-pink {
+	border: 2px solid #1d3557 !important;
+	border-radius: 15px;
+}
+
+.tect-pink, 
+.text-pink,
+[class*="text-pink"],
+[class*="tect-pink"] {
+	color: #1d3557 !important;
+}
+
+.section-bg {
+	background-color: #f4f6f9 !important;
+}
+
+/* Scrollbar Custom */
+::-webkit-scrollbar {
+	width: 8px;
+}
+::-webkit-scrollbar-track {
+	background: #e2eafc !important;
+}
+::-webkit-scrollbar-thumb {
+	background: #1d3557 !important;
+}
+::-webkit-scrollbar-thumb:hover {
+	background: #14243b !important;
+}
+
+/* ==========================================================================
+   HADIAH DIGITAL (KARTU ATM & REKENING)
+   ========================================================================== */
+.credit-card {
+    background-color: #222222 !important;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    width: 100%;
+    max-width: 340px; 
+    height: 200px;    
+    color: #ffffff !important;
+    position: relative !important;
+    margin: 20px auto !important;
+    overflow: hidden;
+}
+
+.card-logo {
+    width: 80px !important;       
+    height: auto !important;      
+    position: absolute !important;
+    top: 15px !important;
+    right: 20px !important;
+}
+
+.card-container {
+    display: flex !important;
+    align-items: center !important;
+    position: absolute !important;
+    top: 75px !important;
+    left: 20px !important;
+    width: calc(100% - 40px) !important;
+}
+
+.card-sim {
+    width: 40px !important;       
+    height: auto !important;
+    margin-right: 15px !important;
+}
+
+.card-number {
+    font-family: 'Courier New', monospace;
+    font-size: 18px !important;
+    font-weight: bold !important;
+    color: #ffffff !important;
+    letter-spacing: 1px !important;
+}
+
+.card-name {
+    font-family: 'Courier New', monospace;
+    font-size: 14px !important;
+    color: #ffffff !important;
+    position: absolute !important;
+    bottom: 20px !important;
+    left: 20px !important;
+    text-transform: uppercase !important;
+}
+
+.copy-button {
+    font-family: 'Courier New', monospace;
+    position: absolute !important;
+    bottom: 15px !important;
+    right: 20px !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border: none !important;
+    padding: 5px 12px !important;
+    border-radius: 4px !important;
+    cursor: pointer !important;
+    font-size: 12px !important;
+    text-decoration: none !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
+}
+
+/* ==========================================================================
+   SECTION PEMBUKA (SAMPUL DEPAN & AKSES PINTU)
+   ========================================================================== */
+.open {
+	background-color: var(--white);
+	height: 100%;
+	width: 100%;
+	position: fixed;
+	top: 0%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	align-content: center;
+	justify-content: center;
+	z-index: 3;
+	overflow-y: hidden;
+	transition: transform 1s ease-in-out;
+}
+
+body.no-scroll {
+    overflow: hidden !important;
+    height: 100vh !important;
+}
+
+.doors {
+	width: 100%;
+	height: 100vh;
+	position: relative;
+	cursor: pointer;
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+}
+
+.door {
+	width: 50%;
+	height: 100%;
+	position: absolute;
+	transform-origin: left;
+	transition: transform 1s, filter 0.5s;
+	overflow: hidden;
+}
+
+.door img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.door.left { left: 0 !important; }
+.door.right {
+	right: 0 !important;
+	transform-origin: right;
+}
+
+.heading-door {
+	position: absolute;
+	text-align: center;
+	width: 50%;
+	font-size: 54px;
+	margin: auto;
+}
+
+.heading-door.left { left: 0; }
+.heading-door.right { right: 0; }
+.huruf-sambung { font-family: 'Sacramento', cursive; }
+
+/* ==========================================================================
+   HERO / COVER SECTION
+   ========================================================================== */
+#hero-section {
+	width: 100%;
+	height: 100vh;
+	background: url("../img/prewed4.jpeg") top left;
+	background-size: cover;
+	position: relative;
+	background-position: center;	
+}
+
+#hero-section h1 { font-size: 40px; }
+
+#hero-section::before {
+	content: "";
+	position: absolute;
+	bottom: 0;
+	top: 0;
+	left: 0;
+	right: 0;
+	background: rgba(29, 53, 87, 0.4) !important;
+	z-index: 1;
+}
+
+#hero-section .container {
+	position: relative;
+	z-index: 3;
+}
+
+#hero-section .btn-get-started {
+	text-transform: uppercase;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 14px;
+	letter-spacing: 1px;
+	display: inline-block;
+	padding: 10px 28px;
+	transition: 0.5s;
+	color: #1d3557;
+	background: var(--white);
+}
+
+#hero-section .btn-get-started:hover {
+	background: var(--pink-hover);
+	color: var(--white);
+}
+
+/* ==========================================================================
+   PEMBUKA SECTION (SALAM & DATA MEMPELAI)
+   ========================================================================== */
+.pembuka-section {
+	padding-top: 75px;
+	padding-bottom: 75px;
+	background: linear-gradient(rgba(10, 24, 47, 0.6), rgba(10, 24, 47, 0.6)), url('../img/bg4.png'); 
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	position: relative;
+	z-index: 1;
+	color: #ffffff !important;
+}
+
+.salam-title {
+	color: #ffffff !important;
+	font-size: 38px;
+	margin-bottom: 10px;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.basmalah {
+	color: #f4d068 !important; 
+	margin: 15px 0 20px 0;
+	font-size: 32px;
+}
+
+.section-title p {
+	margin: 15px auto 0 auto;
+	color: #e0e0e0 !important;
+	line-height: 1.8;
+}
+
+.kolom-mempelai {
+	background: transparent !important;
+	border: none !important;             
+	box-shadow: none !important;         
+}
+
+.nama-mempelai {
+	color: #ffffff !important;
+	font-size: 34px;
+	text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.link-instagram {
+	color: #f4d068 !important; 
+	font-weight: 500;
+	font-size: 15px !important;
+	transition: color 0.3s ease;
+}
+
+.link-instagram:hover { color: #ffffff !important; }
+.nama-orangtua { color: #ffffff !important; }
+.dan-simbol {
+	color: #f4d068 !important;
+	font-size: 40px;
+}
+
+.pembuka-section img.img-fluid {
+    max-width: 50%; 
+    display: block;
+    margin: 0 auto; 
+}
+
+@media (max-width: 576px) {
+	.pembuka-section img.img-fluid { max-width: 75%; }
+	.salam-title { font-size: 28px; }
+}
+
+/* ==========================================================================
+   ACARA SECTION (AKAD & RESEPSI)
+   ========================================================================== */
+#acara-section {
+    background-image: url('../img/bg2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 1;
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+#acara-section .section-title h1.judul-acara {
+    color: #0c2340 !important; 
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#acara-section .section-title p.deskripsi-acara {
+    color: #333d47 !important; 
+    font-weight: 500; 
+    max-width: 650px;
+    margin: 0 auto 35px auto;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.card-acara {
+    background: rgba(255, 255, 255, 0.9) !important; 
+    border: 1px solid rgba(12, 35, 64, 0.1) !important;
+    color: #2d3748 !important; 
+}
+
+.card-acara h4, .ikon-acara { color: #0c2340 !important; font-weight: bold; }
+.garis-pembatas {
+	border-top: 2px solid rgba(12, 35, 64, 0.1);
+	opacity: 1;
+	margin: 15px 0;
+}
+
+/* ==========================================================================
+   LOKASI SECTION (PETA)
+   ========================================================================== */
+#lokasi-section {
+    background-image: url('../img/bg5.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 1;
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+#lokasi-section .judul-lokasi {
+    color: #0c2340 !important;
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+.bingkai-peta {
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(12, 35, 64, 0.1) !important;
+}
+
+/* ==========================================================================
+   LOVE STORY SECTION (TIMELINE)
+   ========================================================================== */
+#love-story-section {
+    background: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), url('../img/bg6.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 1;
+}
+
+#love-story-section .judul-story, 
+#love-story-section .timeline-title {
+    color: #0c2340 !important;
+    font-size: 42px;
+}
+#love-story-section .timeline-title { font-size: 20px; font-weight: bold; }
+
+#love-story-section .timeline-body p {
+    color: #333d47 !important;
+    line-height: 1.7;
+    font-size: 14.5px;
+}
+
+#love-story-section .timeline-panel {
+    background-color: #ffffff !important;
+    border: 1px solid rgba(12, 35, 64, 0.1) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
+}
+
+.timeline {
+	list-style: none;
+	padding: 20px 0 20px;
+	position: relative;
+}
+
+.timeline:before {
+	content: " ";
+	top: 0;
+	bottom: 0;
+	position: absolute;
+	width: 1px;
+	background-color: var(--light-grey);
+	left: 50%;
+	margin-left: 0;
+}
+
+.timeline > li { margin-bottom: 120px; position: relative; }
+.timeline > li:before, .timeline > li:after { content: " "; display: table; }
+.timeline > li:after { clear: both; }
+
+.timeline > li > .timeline-panel {
+	width: 40%;
+	float: left;
+	padding: 30px;
+	position: relative;
+	border-radius: 4px;
+}
+
+.timeline > li > .timeline-panel:before {
+	content: " ";
+	position: absolute;
+	top: 65px;
+	right: -15px;
+	display: inline-block;
+	border-top: 15px solid transparent;
+	border-left: 15px solid var(--very-light-grey);
+	border-right: 0 solid var(--very-light-grey);
+	border-bottom: 15px solid transparent;
+} 
+
+.timeline > li > .timeline-panel:after {
+	content: " ";
+	position: absolute;
+	top: 66px;
+	right: -14px;
+	display: inline-block;
+	border-top: 14px solid transparent;
+	border-left: 14px solid var(--white);
+	border-right: 0 solid var(--white);
+	border-bottom: 14px solid transparent;
+} 
+
+.timeline > li > .timeline-badge {
+	background-size: cover !important;
+	background-position: center !important;
+	background-repeat: no-repeat !important;
+	width: 120px !important;
+	height: 120px !important;
+	position: absolute !important;
+	top: 0 !important; 
+	left: 50% !important;
+	margin-left: -60px !important;
+	z-index: 100 !important;
+	border-radius: 50% !important;
+	border: 4px solid #ffffff !important; 
+	box-shadow: 0 4px 10px rgba(0,0,0,0.15) !important;
+}
+
+.timeline > li.timeline-inverted > .timeline-panel { float: right; }
+
+.timeline > li.timeline-inverted > .timeline-panel:before {
+	border-left-width: 0;
+	border-right-width: 15px;
+	left: -15px;
+	right: auto;
+	border-right-color: var(--very-light-grey);
+}
+
+.timeline > li.timeline-inverted > .timeline-panel:after {
+	border-left-width: 0;
+	border-right-width: 14px;
+	left: -14px;
+	right: auto;
+	border-right-color: var(--white);
+}
+
+.timeline-title { margin-top: 0; }
+.timeline-date {
+	display: block;
+	margin-bottom: 20px;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	color: #888;
+}
+
+.timeline-body > p, .timeline-body > ul { margin-bottom: 0; }
+	.timeline-body > p + p { margin-top: 5px; }
+
+/* ==========================================================================
+   BINGKAI BANYAK FOTO (GALLERY SECTION)
+   ========================================================================== */
+.gallery-wrapper {
+    position: relative;
+    border-radius: 24px;
+    background-image: url('../img/bg12.jpg'); 
+    background-size: 250px; 
+    background-repeat: repeat;
+    padding: 40px; 
+    box-shadow: 0 12px 40px rgba(29, 53, 87, 0.1);
+}
+
+.gallery-wrapper::before {
+    content: "";
+    position: absolute;
+    top: 25px; 
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+    background: #ffffff;
+    border-radius: 16px;
+    z-index: 1;
+}
+
+.judul-gallery {
+    color: #1d3557 !important; 
+    font-size: 3rem;
+    position: relative;
+    z-index: 2;
+    margin-top: 10px;
+}
+
+.gallery-photo-border {
+    border: 4px solid #ffffff;
+    box-shadow: 0 4px 15px rgba(29, 53, 87, 0.12);
+    transition: transform 0.3s ease;
+}
+.gallery-photo-border:hover { transform: scale(1.02); }
+
+/* ==========================================================================
+   GIFT & RSVP & UCAPAN SECTION
+   ========================================================================== */
+#gift-section {
+    background-image: url('../img/bg18.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 1;
+}
+
+#gift-section .gift-header-box {
+    background: rgba(255, 255, 255, 0.85); 
+    backdrop-filter: blur(4px); 
+    -webkit-backdrop-filter: blur(4px);
+    padding: 25px 30px;
+    border-radius: 15px; 
+    max-width: 750px;
+    margin: 0 auto 30px auto; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); 
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+#gift-section .sub-judul-gift {
+    color: #1d3557 !important; 
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+.rsvp-section { padding-bottom: 100px !important; }
+#rsvp-form { margin-top: -20px !important; position: relative; z-index: 10; }
+.rsvp-section .section-title p { margin-bottom: 5px !important; }
+
+#rsvp-section {
+    background-image: url('../img/bg9.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 1;
+}
+
+#rsvp-section .rsvp-header-box {
+    background: rgba(255, 255, 255, 0.85); 
+    backdrop-filter: blur(5px); 
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); 
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+#rsvp-section .sub-judul-rsvp { color: #1d3557 !important; font-weight: 500; font-size: 15px; }
+#rsvp-section .label-rsvp { color: #1d3557 !important; font-weight: 600; }
+
+#komentar-section {
+    background-image: url('../img/bg10.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+#komentar-section .comment-box-card {
+    background: rgba(255, 255, 255, 0.88); 
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(29, 53, 87, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+#komentar-section .sub-judul-komentar { color: #1d3557 !important; font-weight: 500; font-size: 15px; }
+#komentar-section .label-komentar { color: #1d3557 !important; font-weight: 600; }
+#komentar-section .form-control { border: 1px solid #cbd5e1; color: #1d3557; }
+#komentar-section .form-control:focus {
+    border-color: #1d3557;
+    box-shadow: 0 0 0 0.25rem rgba(29, 53, 87, 0.15);
+}
+
+#disqus_thread { background: transparent !important; border: none !important; box-shadow: none !important; }
+
+.rsvp-section h2, .rsvp-section h3, .rsvp-section h4, .rsvp-section p, #rsvp-form label,
+#gift-section h2, #gift-section h3, #gift-section h4, #gift-section p, .modal-content h2, .modal-content h3,
+.rsvp-section span, #gift-section span,
+#rsvp h1, #rsvp h2, #rsvp h3, #rsvp h4, #rsvp h5, #rsvp h6,
+#gift h1, #gift h2, #gift h3, #gift h4, #gift h5, #gift h6,
+.rsvp-section h1, #gift-section h1 {
+    color: #1d3557 !important;
+}
+
+/* ==========================================================================
+   PENUTUP & FOOTER SECTIONS
+   ========================================================================== */
+#penutup-section {
+	position: relative;
+	height: auto !important; 
+	padding: 100px 0 180px 0 !important; 
+	color: var(--white);
+	display: flex;
+	align-items: center;
+}
+
+#penutup-section::before {
+	content: "";
+	position: absolute;
+	top: 0; right: 0; bottom: 0; left: 0;
+	background: 
+		linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.4) 100%),
+		radial-gradient(circle at center bottom, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.5) 100%), 
+		url('../img/prewed15.jpg'); 
+	background-position: center bottom !important;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+#footer {
+    background-image: url('../img/bg11.png'); 
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 1;
+}
+
+#footer::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(255, 255, 255, 0.3); 
+    z-index: -1;
+}
+
+#penutup-section ~ footer, footer, footer a, footer p, #footer .footer-link-navy {
+    color: #1d3557 !important; 
+    text-decoration: none !important; 
+}
+#footer .footer-link-navy { font-size: 14px; transition: all 0.3s ease; display: inline-block; }
+footer a:hover, #footer .footer-link-navy:hover { color: #14243b !important; }
+#footer .footer-link-navy:hover { transform: translateY(-2px); }
+
+/* ==========================================================================
+   NAVIGASI MUSIK (BOTTOM FLOATING NAV)
+   ========================================================================== */
+.nav {
+	 position: fixed;
+	 bottom: 0; left: 0; right: 0;
+	 list-style-type: none;
+	 display: flex;
+	 background-color: #1d3557 !important;
+	 height: 80px;
+	 z-index: 9999;
+	 pointer-events: auto;
+	 opacity: 0;
+	 visibility: hidden;
+	 transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.nav.show { opacity: 1; visibility: visible; pointer-events: auto; }
+.nav li { flex: 1; }
+.nav li a {
+	text-decoration: none;
+	color: var(--white);
+	width: 100%; height: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	font-size: 20px;
+	z-index: 1;
+	position: relative; 
+    cursor: pointer;
+}
+
+.nav li a:hover { color: var(--white); }
+.nav li a.nav-item-music {
+	transform: translateY(-20%);
+	font-size: 30px;
+	top: -30px;
+	transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);	
+}
+
+.nav .nav-music {
+	width: 90px; height: 90px;
+	border-radius: 50%;
+	background-color: var(--dark);
+	position: absolute;
+	top: -35px; left: 50%;
+	transform: translateX(-50%);
+}
+
+.nav li a.rotate { animation: rotateAnimation 5s linear infinite; }
+@keyframes rotateAnimation {
+	from { transform: rotate(0deg); }
+	to { transform: rotate(360deg); }
+}
+
+#content-section { overflow-x: hidden; }
+
+/* ==========================================================================
+   MEDIA QUERIES (RESPONSIVE STYLES)
+   ========================================================================== */
+@media(max-width: 480px) {
+	.timeline > li > .timeline-panel { width: 75% !important; }
+	.timeline > li > .timeline-panel:before { top: 30px; }
+	.timeline > li > .timeline-panel:after { top: 31px; }
+	.timeline:before { margin-left: -64px; }
+	.timeline > li > .timeline-badge { width: 60px; height: 60px; margin-left: -20px !important; }
+}
+
+@media (max-width: 576px) {
+    #lokasi-section .judul-lokasi { font-size: 28px; }
+    #gift-section .gift-header-box { padding: 15px 20px; margin-bottom: 20px; }
+    #gift-section .sub-judul-gift { font-size: 13.5px; }
+    .gallery-wrapper { padding: 20px; background-size: 150px; }
+    .gallery-wrapper::before { top: 12px; left: 12px; right: 12px; bottom: 12px; }
+    .judul-gallery { font-size: 2.2rem; }
+}
+
+@media (max-width: 992px) {
+	.timeline:before { left: 50px !important; }
+	.timeline > li > .timeline-panel {
+		width: calc(100% - 100px) !important;
+		float: right !important;
+		margin-left: 80px !important;
+	}
+	.timeline > li > .timeline-badge {
+		left: 50px !important;
+		margin-left: -40px !important;
+		width: 80px !important; 
+		height: 80px !important;
+		top: 10px !important;
+	}
+	.timeline > li > .timeline-panel:before {
+		border-left-width: 0 !important;
+		border-right-width: 15px !important;
+		left: -15px !important; right: auto !important;
+		border-right-color: #e5e5e5 !important;
+		top: 35px !important;
+	}
+	.timeline > li > .timeline-panel:after {
+		border-left-width: 0 !important;
+		border-right-width: 14px !important;
+		left: -14px !important; right: auto !important;
+		border-right-color: #ffffff !important;
+		top: 36px !important;
+	}
+	.card-acara { max-width: 380px; margin: 0 auto; }
+	#acara-section .section-title h1 { color: #0c2340 !important; }
+	
+	.btn-pink, a.btn.btn-pink, .card-acara .btn-pink {
+		font-family: sans-serif !important;
+		text-transform: uppercase !important;
+		font-weight: bold !important;
+		font-size: 14px !important; 
+		letter-spacing: 1px !important;
+		padding: 10px 28px !important;
+		border-radius: 50px !important; 
+		transition: 0.5s !important;
+		color: #ffffff !important; 
+		background-color: #1d3557 !important; 
+		background: #1d3557 !important;
+		border: none !important;
+		text-decoration: none !important;
+	}
+	.btn-pink:hover, a.btn.btn-pink:hover {
+		background-color: var(--pink-hover) !important;
+		background: var(--pink-hover) !important;
+	}
+}
+	/* Memastikan teks judul tetap konsisten mengikuti tema navy di HP */
+#acara-section .section-title h1 {
+	color: #0c2340 !important;
+}
+} /* FIXED: Query Media ditutup dengan aman di sini */
+
+.border-pink {
+	border-radius: 15px;
+	border: 2px solid var(--pink);
+}
+
+.btn-kirim {
+	font-weight: bold;
+	color: var(--white);
+	background: var(--pink);
+}
+
+.btn-kirim:hover {
+	background: var(--pink);
+	color: var(--white);
+}
+
+body {
+	padding-bottom: 90px !important; 
+}
+
+.rsvp-section {
+	padding-bottom: 100px !important;
+}
+
+#rsvp-form {
+	margin-top: -20px !important; 
+	position: relative;
+	z-index: 10;
+}
+
+.rsvp-section .section-title p {
+	margin-bottom: 5px !important;
+}
+
+#disqus_thread {
+	background: transparent !important;
+	border: none !important;
+	box-shadow: none !important;
+}
+
+#penutup-section {
+	position: relative;
+	height: auto !important; 
+	/* PERBAIKAN: Memperlebar padding atas & bawah agar tinggi gambar proporsional */
+	padding: 100px 0 180px 0 !important; 
+	color: var(--white);
+	display: flex;
+	align-items: center;
+}
+
+#penutup-section::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;	
+	left: 0;
+	/* PERBAIKAN: Angka rgba diturunkan menjadi 0.1, 0.4, dan 0.5 agar jauh lebih terang */
+	background: 
+		linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.4) 100%),
+		radial-gradient(circle at center bottom, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.5) 100%), 
+		url('../img/prewed15.jpg'); 
+	
+	/* PERBAIKAN: Memaksa fokus gambar ke bagian bawah (bottom) agar kedua tangan terlihat jelas */
+	background-position: center bottom !important;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+/* Pembersihan karakter spasi ilegal agar warna teks footer bekerja 100% */
+#penutup-section ~ footer, 
+footer, 
+footer a, 
+footer p {
+	color: #1d3557 !important; 
+	text-decoration: none !important; 
+}
+
+/* Efek saat teks "Back to top" disentuh */
+footer a:hover {
+	color: #14243b !important; 
+}
+
+/* ==========================================================================
+   TUMPUKAN WARNA TEMA: DEEP NAVY BLUE (TIDAK MERUSAK LAYOUT ASLI)
+   ========================================================================== */
+
+:root {
+	--pink: #1d3557 !important;
+	--pink-muted: #f4f6f9 !important;
+	--pink-light: #e2eafc !important;
+	--pink-hover: #14243b !important;
+}
+
+/* Paksa semua elemen warna pink lama menjadi Navy Blue */
+.btn-pink, 
+a.btn.btn-pink, 
+.card-acara .btn-pink,
+.btn-kirim,
+.btn-kirim-rsvp,
+button.btn-kirim-rsvp {
+	background-color: #1d3557 !important;
+	background: #1d3557 !important;
+	border-color: #1d3557 !important;
+	color: #ffffff !important;
+}
+
+/* Efek Hover Tombol */
+.btn-pink:hover, 
+a.btn.btn-pink:hover,
+.btn-kirim:hover,
+.btn-kirim-rsvp:hover {
+	background-color: #14243b !important;
+	background: #14243b !important;
+	border-color: #14243b !important;
+	color: #ffffff !important;
+}
+
+/* Mengubah Teks Pink */
+.tect-pink, 
+.text-pink,
+#acara-section .section-title h1 {
+	color: #1d3557 !important;
+}
+
+/* Mengubah Latar Belakang Section Pink Muted */
+.section-bg {
+	background-color: #f4f6f9 !important;
+}
+
+/* Mengubah Border */
+.border-pink {
+	border: 2px solid #1d3557 !important;
+}
+
+/* Mengubah Warna Bar Navigasi Bawah */
+.nav {
+	background-color: #1d3557 !important;
+}
+
+/* Mengubah Scrollbar */
+::-webkit-scrollbar-track {
+	background: #e2eafc !important;
+}
+::-webkit-scrollbar-thumb {
+	background: #1d3557 !important;
+}
+::-webkit-scrollbar-thumb:hover {
+	background: #14243b !important;
+}
+
+/* Mengubah Overlay Hero Section (Cover) */
+#hero-section::before {
+	background: rgba(29, 53, 87, 0.4) !important;
+}
+
+/* Mengubah Teks Footer */
+#penutup-section ~ footer, 
+footer, 
+footer a, 
+footer p {
+	color: #1d3557 !important; 
+}
+footer a:hover {
+	color: #14243b !important; 
+}
+
+/* --- TEMBAK WARNA TEKS WEDDING GIFT & RSVP --- */
+.rsvp-section h2,
+.rsvp-section h3,
+.rsvp-section h4,
+.rsvp-section p,
+#rsvp-form label,
+#gift-section h2,
+#gift-section h3,
+#gift-section h4,
+#gift-section p,
+.modal-content h2,
+.modal-content h3 {
+	color: #1d3557 !important;
+}
+
+/* Jika teksnya dibungkus span atau link */
+.rsvp-section span,
+#gift-section span {
+	color: #1d3557 !important;
+}	
+
+/* --- PAKSA SEMUA ELEMEN TEKS PINK MENJADI NAVY --- */
+.text-pink, 
+.tect-pink,
+[class*="text-pink"],
+[class*="tect-pink"] {
+	color: #1d3557 !important;
+}
+
+/* --- TEMBAK JUDUL UTAMA DI SECTION RSVP & GIFT --- */
+#rsvp h1, #rsvp h2, #rsvp h3, #rsvp h4, #rsvp h5, #rsvp h6,
+#gift h1, #gift h2, #gift h3, #gift h4, #gift h5, #gift h6,
+.rsvp-section h1, .rsvp-section h2, .rsvp-section h3,
+#gift-section h1, #gift-section h2, #gift-section h3 {
+	color: #1d3557 !important;
+}
+
+/* ==========================================================================
+   LATAR BELAKANG UNTUK LOKASI SECTION (BG3)
+   ========================================================================== */
+
+#lokasi-section {
+	/* Memanggil gambar bg3.jpg */
+	background-image: url('../img/bg5.jpg'); /* Sesuaikan path folder gambar Anda jika berbeda */
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	position: relative;
+	z-index: 1;
+	padding-top: 75px;
+	padding-bottom: 75px;
+}
+
+/* Mengubah teks judul lokasi menjadi Navy Tua agar kontras dengan warna putih bg3 */
+#lokasi-section .judul-lokasi {
+	color: #0c2340 !important; /* Warna Navy Gelap */
+	font-size: 38px;
+	margin-bottom: 30px;
+}
+
+/* Membuat sudut tampilan iFrame Peta Google Maps melengkung halus (aesthetic) */
+.bingkai-peta {
+	border-radius: 15px;
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08); /* Memberikan bayangan halus di sekeliling peta */
+	border: 1px solid rgba(12, 35, 64, 0.1) !important;
+}
+
+/* Mengoptimalkan tombol maps jika berpotensi terlalu lebar di HP */
+@media (max-width: 576px) {
+	#lokasi-section .judul-lokasi {
+		font-size: 28px;
+	}
+}
+
+/* ==========================================================================
+   LATAR BELAKANG UNTUK LOVE STORY SECTION (BG6 + OVERLAY KONTRAS)
+   ========================================================================== */
+
+#love-story-section {
+	/* Overlay putih transparan 85% agar corak pola bunga bg6 tidak merusak legibilitas teks */
+	background: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), 
+				url('../img/bg6.jpg'); /* Sesuaikan letak folder gambar Anda */
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	position: relative;
+	z-index: 1;
+}
+
+/* Judul Utama */
+#love-story-section .judul-story {
+	color: #0c2340 !important; /* Warna Navy Tua agar kontras tinggi */
+	font-size: 42px;
+}
+
+/* Judul Babak Cerita (Awal Kisah, Janji Setia, dll) */
+#love-story-section .timeline-title {
+	color: #0c2340 !important; /* Diubah menjadi Navy */
+	font-weight: bold;
+}
+
+/* Paragraf Isi Cerita */
+#love-story-section .timeline-body p {
+	color: #333d47 !important; /* Abu-abu gelap pekat agar sangat mudah dibaca */
+	line-height: 1.7;
+	font-size: 14.5px;
+}
+
+/* Panel Kotak Cerita */
+#love-story-section .timeline-panel {
+	background-color: #ffffff !important; /* Putih bersih solid */
+	border: 1px solid rgba(12, 35, 64, 0.1) !important;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Latar belakang section utama */
+#gift-section {
+	background-image: url('../img/bg18.png'); /* Sesuaikan lokasi file bg8.png */
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	position: relative;
+	z-index: 1;
+}
+
+/* KUNCI KONTRAST: Kotak pelindung teks transparan */
+#gift-section .gift-header-box {
+	background: rgba(255, 255, 255, 0.85); /* Lapisan putih transparan 85% */
+	backdrop-filter: blur(4px); /* Efek blur halus di belakang kotak */
+	-webkit-backdrop-filter: blur(4px);
+	padding: 25px 30px;
+	border-radius: 15px; /* Sudut melengkung halus */
+	max-width: 750px;
+	margin: 0 auto 30px auto; /* Centering kotak */
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Shadow tipis agar text-box terlihat hidup */
+	border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Warna teks deskripsi di dalam kotak pelindung */
+#gift-section .sub-judul-gift {
+	color: #1d3557 !important; /* Disamakan dengan warna Navy judul utama agar serasi */
+	font-weight: 500;
+	line-height: 1.6;
+	margin-bottom: 0;
+	font-size: 15px;
+}
+
+/* --- RESPONSIVE UNTUK LAYAR HP --- */
+@media (max-width: 576px) {
+	#gift-section .gift-header-box {
+		padding: 15px 20px;
+		margin-bottom: 20px;
+	}
+	#gift-section .sub-judul-gift {
+		font-size: 13.5px;
+	}
+}
+
+/* ==========================================================================
+   LATAR BELAKANG UNTUK RSVP SECTION (BG2 + GLASSMORPHISM BOX)
+   ========================================================================== */
+
+#rsvp-section {
+	background-image: url('../img/bg9.png'); /* Sesuaikan path folder letak file bg2.jpg Anda */
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	position: relative;
+	z-index: 1;
+}
+
+/* Kotak putih pelindung teks dan form agar kontras di atas bg2.jpg */
+#rsvp-section .rsvp-header-box {
+	background: rgba(255, 255, 255, 0.85); /* Putih transparan 85% */
+	backdrop-filter: blur(5px); /* Efek blur halus */
+	-webkit-backdrop-filter: blur(5px);
+	border-radius: 20px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Efek bayangan lembut */
+	border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Memastikan deskripsi di bawah judul berwarna Navy Tua pekat */
+#rsvp-section .sub-judul-rsvp {
+	color: #1d3557 !important;
+	font-weight: 500;
+	font-size: 15px;
+}
+
+/* Memastikan label input ("Nama", "Jumlah", "Status") berwarna Navy Tua pekat */
+#rsvp-section .label-rsvp {
+	color: #1d3557 !important;
+	font-weight: 600;
+}
+
+/* ==========================================================================
+   STYLE UNTUK BACKGROUND SEKSI KOMENTAR / UCAPAN
+   ========================================================================== */
+
+#komentar-section {
+	/* Menggunakan file bg8.png atau bg9.jpg sebagai background seksi ucapan */
+	background-image: url('../img/bg10.png'); 
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	z-index: 1;
+}
+
+/* Kotak putih transparan pelindung form ucapan */
+#komentar-section .comment-box-card {
+	background: rgba(255, 255, 255, 0.88); /* Putih transparan 88% */
+	backdrop-filter: blur(5px);
+	-webkit-backdrop-filter: blur(5px);
+	border-radius: 20px;
+	box-shadow: 0 10px 30px rgba(29, 53, 87, 0.08);
+	border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Mengubah warna teks deskripsi menjadi Navy agar tajam */
+#komentar-section .sub-judul-komentar {
+	color: #1d3557 !important;
+	font-weight: 500;
+	font-size: 15px;
+}
+
+/* Mengubah warna label "Nama" dan "Ucapan / Doa" menjadi Navy Tua pekat */
+#komentar-section .label-komentar {
+	color: #1d3557 !important;
+	font-weight: 600;
+}
+
+/* Modifikasi border kolom input data agar lebih halus */
+#komentar-section .form-control {
+	border: 1px solid #cbd5e1;
+	color: #1d3557;
+}
+
+#komentar-section .form-control:focus {
+	border-color: #1d3557;
+	box-shadow: 0 0 0 0.25rem rgba(29, 53, 87, 0.15);
+}
+
+/* ==========================================================================
+   STYLE BACKGROUND UNTUK FOOTER SECTION (BUNGA NAVY)
+   ========================================================================== */
+
+#footer {
+	/* Memasang gambar bg11.jpg sebagai latar belakang footer */
+	background-image: url('../img/bg11.png'); /* Sesuaikan path dengan folder gambar Anda */
+	background-size: cover;
+	background-position: center center;
+	background-repeat: no-repeat;
+	position: relative;
+	z-index: 1;
+}
+
+/* Membuat lapisan transparan tipis agar background bunga terlihat lebih soft */
+#footer::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(255, 255, 255, 0.3); /* Putih transparan 30% */
+	z-index: -1;
+}
+
+/* Pewarnaan teks link pada footer menggunakan warna Navy gelap */
+#footer .footer-link-navy {
+	color: #1d3557 !important; /* Warna Navy pekat agar sangat kontras di area tengah yang terang */
+	font-size: 14px;
+	transition: all 0.3s ease;
+	display: inline-block;
+}
+
+/* Efek ketika kursor diarahkan ke link atau tombol */
+#footer .footer-link-navy:hover {
+	color: #457b9d !important; /* Berubah menjadi biru agak muda saat di-hover */
+	transform: translateY(-2px); /* Efek melayang sedikit ke atas */
+}
+
+/* ==========================================================================
+   STYLE BINGKAI FULL BUNGA NAVY (UNTUK GALLERY)
+   ========================================================================== */
+
+.gallery-wrapper {
+	position: relative;
+	border-radius: 24px;
+	
+	/* 1. Memasang bg12.jpg sebagai bingkai luar yang full */
+	background-image: url('../img/bg12.jpg'); /* Sesuaikan folder tempat Anda menyimpan bg12.jpg */
+	background-size: 250px; /* Mengatur kerapatan/ukuran motif bunga luar */
+	background-repeat: repeat;
+	
+	/* 2. Mengatur ketebalan bingkai bunga (full di atas, bawah, kiri, kanan) */
+	padding: 40px; 
+	
+	/* 3. Efek bayangan agar kotak galeri terlihat timbul mewah */
+	box-shadow: 0 12px 40px rgba(29, 53, 87, 0.1);
+}
+
+/* Membuat area dalam (tempat foto & judul) kembali berwarna putih bersih */
+.gallery-wrapper::before {
+	content: "";
+	position: absolute;
+	/* Memberikan jarak dari tepi luar agar motif bunga tetap kelihatan sebagai bingkai */
+	top: 25px; 
+	left: 25px;
+	right: 25px;
+	bottom: 25px;
+	background: #ffffff;
+	border-radius: 16px;
+	z-index: 1;
+}
+
+/* Memastikan teks judul galeri berada di atas lapisan putih */
+.judul-gallery {
+	color: #1d3557 !important; /* Mengubah warna judul menjadi Navy gelap agar serasi */
+	font-size: 3rem;
+	position: relative;
+	z-index: 2;
+	margin-top: 10px;
+}
+
+/* Menyesuaikan border foto agar serasi dengan bingkai barunya */
+.gallery-photo-border {
+	border: 4px solid #ffffff;
+	box-shadow: 0 4px 15px rgba(29, 53, 87, 0.12);
+	transition: transform 0.3s ease;
+}
+
+.gallery-photo-border:hover {
+	transform: scale(1.02);
+}
+
+/* Responsif Layar HP: Menyesuaikan ketebalan bingkai bunga agar tidak sempit */
+@media (max-width: 576px) {
+	.gallery-wrapper {
+		padding: 20px; /* Memperkecil padding luar di HP */
+		background-size: 150px; /* Motif bunga ikut mengecil di HP agar proporsional */
+	}
+	.gallery-wrapper::before {
+		top: 12px;
+		left: 12px;
+		right: 12px;
+		bottom: 12px;
+	}
+	.judul-gallery {
+		font-size: 2.2rem;
+	}
+}
+
+/* ==========================================================================
+   SISTEM BUKA UNDANGAN (TIRAI OVERLAY)
+   ========================================================================= */
+.open {
+	background-color: var(--white);
+	height: 100vh;
+	width: 100%;
+	position: fixed;
+	top: 0;
+	left: 0;
+	display: flex;
+	flex-direction: column;
+	z-index: 99999; /* Memastikan tirai menutupi semua konten termasuk navigasi */
+	overflow: hidden;
+	
+	/* TAMBAHKAN INI: Efek animasi geser selama 1 detik */
+	transition: transform 1s ease-in-out, opacity 1s ease-in-out; 
+}
+
+/* ==========================================================================
+   CRITICAL CORE: LOCK SCROLL (WAJIB TARUH DI PALING BAWAH FILE CSS)
+   ========================================================================= */
+body.no-scroll {
+	overflow: hidden !important;
+	height: 100vh !important;
+	position: fixed !important;
+	width: 100% !important;
+}
+
+/* Memaksa warna background tombol OK SweetAlert menjadi Navy */
+div.swal2-container .swal2-styled.swal2-confirm {
+	background-color: #1d3557 !important; /* Warna Navy Blue */
+	color: #ffffff !important;            /* Warna teks tetap putih */
+	border: none !important;
+	box-shadow: none !important;
+}
+
+/* Efek saat tombol OK disentuh kursor (Hover) */
+div.swal2-container .swal2-styled.swal2-confirm:hover {
+	background-color: #457b9d !important; /* Warna navy yang sedikit lebih muda saat di-hover */
+}
